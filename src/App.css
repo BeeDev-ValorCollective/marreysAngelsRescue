@@ -1,0 +1,26 @@
+:root {
+  --background: #EFF0F3;
+  --font: #102025;
+  --accent: #FEC061;
+  --secondary: #175F63;
+  --tertiary: #17B9C6;
+}
+
+body {
+  background-color: var(--background);
+
+  header {
+    background-color: var(--accent);
+    color: var(--font);
+  }
+  main {
+    button {
+      background-color: var(--tertiary);
+      color: var(--font);
+    }
+  }
+  footer {
+    background-color: var(--secondary);
+    color: var(--background);
+  }
+}
